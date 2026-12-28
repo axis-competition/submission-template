@@ -1,6 +1,8 @@
 # [Judul Aplikasi Web]
 
-> AXIS 2026 | Frontend Development Competition | GALAKSI 2026
+> AXIS 2026, Frontend Development Competition (GALAKSI 2026)
+>
+> Template resmi Batch 1. Kompetisi telah selesai pada 28 Desember 2026. Template tetap tersedia sebagai referensi dokumentasi karya. [Guidebook resmi](https://axis-competition.github.io/axis-2026/guidebook.html).
 
 **Kategori:** [A / B / C]
 
@@ -63,7 +65,7 @@ Pilih **satu** kategori yang sesuai:
 - **Video demo (maksimal 3 menit):** [https://...]
 - **Dokumen ringkasan PDF (3 sampai 5 halaman):** [Tautan atau nama file]
 
-Pastikan seluruh tautan dapat diakses oleh dewan juri selama penjurian.
+Untuk pengumpulan karya Batch 1, seluruh tautan wajib dapat diakses oleh dewan juri selama penjurian. Ketentuan ini dipertahankan sebagai referensi arsip.
 
 ## 9. Akun Demonstrasi untuk Juri
 
